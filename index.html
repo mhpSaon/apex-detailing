@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX DETAILING — Премиальный детейлинг автомобилей</title>
+    <meta name="description" content="Студия премиального детейлинга APEX DETAILING. Керамика, полировка, химчистка, оклейка пленкой. Безупречный результат.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#" class="logo">
+                <span class="logo__mark">A</span>
+                <span class="logo__text">APEX<span>DETAILING</span></span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#services" class="nav__link">Услуги</a>
+                <a href="#calculator" class="nav__link">Калькулятор</a>
+                <a href="#about" class="nav__link">О студии</a>
+                <a href="#contacts" class="nav__link">Контакты</a>
+            </nav>
+
+            <button class="btn btn--primary header__cta" data-open-modal>Записаться</button>
+
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__bg"></div>
+        <div class="container hero__inner">
+            <div class="hero__content">
+                <span class="hero__badge">● Premium Car Care Studio</span>
+                <h1 class="hero__title">
+                    Искусство <span class="accent">безупречного</span> блеска
+                </h1>
+                <p class="hero__subtitle">
+                    Студия премиального детейлинга APEX DETAILING — мы возвращаем автомобилям состояние нового и защищаем их на годы вперёд.
+                </p>
+                <div class="hero__actions">
+                    <button class="btn btn--primary" data-open-modal>Записаться на сервис</button>
+                    <a href="#calculator" class="btn btn--ghost">Рассчитать стоимость</a>
+                </div>
+            </div>
+
+            <div class="hero__features">
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L3 7v6c0 5 3.5 9 9 11 5.5-2 9-6 9-11V7l-9-5z"/><path d="M9 12l2 2 4-4"/></svg>
+                    </div>
+                    <h3>Гарантия 3 года</h3>
+                    <p>На все виды керамических покрытий</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>От 1 дня</h3>
+                    <p>Срочное выполнение большинства услуг</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-card__icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7h-3V5a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a1 1 0 0 0-1 1v11a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1z"/></svg>
+                    </div>
+                    <h3>Премиум-материалы</h3>
+                    <p>Gyeon, Koch-Chemie, XPEL, SunTek</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">— Наши услуги</span>
+                <h2 class="section-title">Полный спектр <span class="accent">детейлинг-услуг</span></h2>
+                <p class="section-sub">Работаем с автомобилями любого класса и состояния. Используем только проверенные материалы и технологии.</p>
+            </div>
+
+            <div class="services__grid">
+                <article class="service-card">
+                    <div class="service-card__num">01</div>
+                    <div class="service-card__icon">
+                        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+                    </div>
+                    <h3>Керамическое покрытие</h3>
+                    <p>Защитный нано-слой с гидрофобным эффектом. Глубокий блеск, защита от царапин, УФ и реагентов.</p>
+                    <div class="service-card__price">
+                        <span class="service-card__from">от</span>
+                        <span class="service-card__amount">25 000 ₽</span>
+                    </div>
+                    <button class="btn btn--ghost service-card__btn" data-open-modal>Заказать</button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__num">02</div>
+                    <div class="service-card__icon">
+                        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12c3-6 15-6 18 0M3 12c3 6 15 6 18 0"/><circle cx="12" cy="12" r="2"/></svg>
+                    </div>
+                    <h3>Абразивная полировка</h3>
+                    <p>Удаление царапин, «паутины», восстановление заводского блеска лакокрасочного покрытия.</p>
+                    <div class="service-card__price">
+                        <span class="service-card__from">от</span>
+                        <span class="service-card__amount">15 000 ₽</span>
+                    </div>
+                    <button class="btn btn--ghost service-card__btn" data-open-modal>Заказать</button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__num">03</div>
+                    <div class="service-card__icon">
+                        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7l3-4h12l3 4M3 7v13h18V7M3 7h18M8 11v5M12 11v5M16 11v5"/></svg>
+                    </div>
+                    <h3>Химчистка салона</h3>
+                    <p>Глубокая очистка кожи, ткани, пластика. Удаление пятен, запахов, бактерий. Антимикробная обработка.</p>
+                    <div class="service-card__price">
+                        <span class="service-card__from">от</span>
+                        <span class="service-card__amount">8 000 ₽</span>
+                    </div>
+                    <button class="btn btn--ghost service-card__btn" data-open-modal>Заказать</button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-card__num">04</div>
+                    <div class="service-card__icon">
+                        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M8 15h3"/></svg>
+                    </div>
+                    <h3>Оклейка плёнкой</h3>
+                    <p>Полиуретановая и виниловая плёнка. Защита от сколов, изменение цвета, антихром, тонировка.</p>
+                    <div class="service-card__price">
+                        <span class="service-card__from">от</span>
+                        <span class="service-card__amount">45 000 ₽</span>
+                    </div>
+                    <button class="btn btn--ghost service-card__btn" data-open-modal>Заказать</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="calculator" id="calculator">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-tag">— Калькулятор</span>
+                <h2 class="section-title">Рассчитайте <span class="accent">стоимость</span> онлайн</h2>
+                <p class="section-sub">Выберите класс автомобиля и нужные услуги — итоговая цена обновится автоматически.</p>
+            </div>
+
+            <div class="calc">
+                <div class="calc__panel">
+                    <h3 class="calc__title">1. Класс автомобиля</h3>
+                    <div class="calc__options" id="carClass">
+                        <label class="calc-option">
+                            <input type="radio" name="carClass" value="sedan" checked>
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Седан</span>
+                                <span class="calc-option__desc">BMW 3, Mercedes C, Audi A4</span>
+                            </span>
+                            <span class="calc-option__mult">×1.0</span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="carClass" value="crossover">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Кроссовер</span>
+                                <span class="calc-option__desc">BMW X3, Audi Q5, Volvo XC60</span>
+                            </span>
+                            <span class="calc-option__mult">×1.2</span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="radio" name="carClass" value="suv">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Внедорожник</span>
+                                <span class="calc-option__desc">BMW X5, Mercedes GLE, Range Rover</span>
+                            </span>
+                            <span class="calc-option__mult">×1.4</span>
+                        </label>
+                    </div>
+
+                    <h3 class="calc__title" style="margin-top: 2.5rem;">2. Выберите услуги</h3>
+                    <div class="calc__options" id="services">
+                        <label class="calc-option">
+                            <input type="checkbox" name="service" value="ceramic" data-price="25000">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Керамическое покрытие</span>
+                                <span class="calc-option__desc">Базовая цена: 25 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="service" value="polish" data-price="15000">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Абразивная полировка</span>
+                                <span class="calc-option__desc">Базовая цена: 15 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="service" value="cleaning" data-price="8000">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Химчистка салона</span>
+                                <span class="calc-option__desc">Базовая цена: 8 000 ₽</span>
+                            </span>
+                        </label>
+                        <label class="calc-option">
+                            <input type="checkbox" name="service" value="film" data-price="45000">
+                            <span class="calc-option__body">
+                                <span class="calc-option__name">Оклейка плёнкой</span>
+                                <span class="calc-option__desc">Базовая цена: 45 000 ₽</span>
+                            </span>
+                        </label>
+                    </div>
+                </div>
+
+                <aside class="calc__result">
+                    <div class="calc__result-head">
+                        <span>Ваш расчёт</span>
+                        <div class="calc__result-badge" id="discountBadge" hidden>−10% COMBO</div>
+                    </div>
+
+                    <div class="calc__lines" id="calcLines">
+                        <div class="calc__empty">Выберите хотя бы одну услугу</div>
+                    </div>
+
+                    <div class="calc__total">
+                        <div class="calc__total-row">
+                            <span>Итого:</span>
+                            <span class="calc__total-amount" id="totalAmount">0 ₽</span>
+                        </div>
+                        <div class="calc__total-row calc__total-row--old" id="oldPriceRow" hidden>
+                            <span>Без скидки:</span>
+                            <span id="oldPrice">0 ₽</span>
+                        </div>
+                    </div>
+
+                    <button class="btn btn--primary calc__cta" data-open-modal>Записаться со скидкой</button>
+                    <p class="calc__note">* Финальная стоимость может отличаться после осмотра автомобиля</p>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container about__inner">
+            <div class="about__text">
+                <span class="section-tag">— О студии</span>
+                <h2 class="section-title">Больше, чем просто <span class="accent">мойка</span></h2>
+                <p>
+                    APEX DETAILING — это команда мастеров с опытом более 10 лет в премиальном сегменте. Мы работаем только с проверенными материалами мировых брендов и даём официальную гарантию на все виды работ.
+                </p>
+                <div class="about__stats">
+                    <div class="stat">
+                        <div class="stat__num">1200<span class="accent">+</span></div>
+                        <div class="stat__label">Автомобилей обслужено</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">10<span class="accent">+</span></div>
+                        <div class="stat__label">Лет на рынке</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat__num">98<span class="accent">%</span></div>
+                        <div class="stat__label">Клиентов возвращаются</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about__visual">
+                <div class="about__card">
+                    <div class="about__card-title">Почему APEX?</div>
+                    <ul class="about__list">
+                        <li><span class="accent">✓</span> Собственный детейлинг-центр 800 м²</li>
+                        <li><span class="accent">✓</span> Сертифицированные мастера</li>
+                        <li><span class="accent">✓</span> Фото- и видеоотчёт каждого этапа</li>
+                        <li><span class="accent">✓</span> Подменный автомобиль на время работ</li>
+                        <li><span class="accent">✓</span> Официальная гарантия до 5 лет</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="contacts" id="contacts">
+        <div class="container contacts__inner">
+            <div class="contacts__info">
+                <span class="section-tag">— Контакты</span>
+                <h2 class="section-title">Приезжайте <span class="accent">к нам</span></h2>
+                <div class="contacts__items">
+                    <div class="contacts__item">
+                        <div class="contacts__label">Адрес</div>
+                        <div class="contacts__value">г. Москва, ул. Автозаводская, 23к1</div>
+                    </div>
+                    <div class="contacts__item">
+                        <div class="contacts__label">Телефон</div>
+                        <div class="contacts__value">+7 (495) 123-45-67</div>
+                    </div>
+                    <div class="contacts__item">
+                        <div class="contacts__label">Режим работы</div>
+                        <div class="contacts__value">Ежедневно, 09:00 — 22:00</div>
+                    </div>
+                </div>
+            </div>
+            <div class="contacts__map">
+                <div class="contacts__map-placeholder">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8 2 5 5 5 9c0 5 7 13 7 13s7-8 7-13c0-4-3-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                    <p>Карта загрузится здесь</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <span class="logo__mark">A</span>
+                    <span class="logo__text">APEX<span>DETAILING</span></span>
+                </a>
+                <p>Премиальный детейлинг автомобилей в Москве</p>
+            </div>
+            <div class="footer__nav">
+                <a href="#services">Услуги</a>
+                <a href="#calculator">Калькулятор</a>
+                <a href="#about">О студии</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <div class="footer__copy">
+                © 2026 APEX DETAILING. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal" hidden>
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__window">
+            <button class="modal__close" data-close-modal aria-label="Закрыть">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+
+            <div class="modal__head">
+                <h3>Запись на сервис</h3>
+                <p>Оставьте заявку — мы перезвоним в течение 15 минут</p>
+            </div>
+
+            <form class="form" id="bookingForm" novalidate>
+                <div class="form__field">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" placeholder="Александр" required>
+                    <span class="form__error" data-error="name"></span>
+                </div>
+
+                <div class="form__field">
+                    <label for="phone">Телефон</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    <span class="form__error" data-error="phone"></span>
+                </div>
+
+                <div class="form__field">
+                    <label for="service-select">Услуга</label>
+                    <select id="service-select" name="service">
+                        <option value="">Выберите услугу</option>
+                        <option value="Керамическое покрытие">Керамическое покрытие</option>
+                        <option value="Абразивная полировка">Абразивная полировка</option>
+                        <option value="Химчистка салона">Химчистка салона</option>
+                        <option value="Оклейка плёнкой">Оклейка плёнкой</option>
+                        <option value="Комплекс услуг">Комплекс услуг</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn--primary form__submit">Отправить заявку</button>
+                <p class="form__agree">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- SUCCESS TOAST -->
+    <div class="toast" id="toast" hidden>
+        <span class="toast__icon">✓</span>
+        <span class="toast__text">Заявка отправлена! Мы скоро свяжемся с вами.</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
