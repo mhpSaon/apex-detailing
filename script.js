@@ -303,7 +303,7 @@ document.addEventListener('touchend', (e) => {
 
 console.log('%c APEX DETAILING ', 'background: #c6ff3d; color: #000; font-weight: bold; padding: 6px 12px; border-radius: 4px;', 'Premium Car Care Studio');
 // === ОТПРАВКА ЗАЯВКИ В TELEGRAM ===
-document.addEventListener('submit', async (e) => {
+document.addEventListener('submit', function(e) {
   const form = e.target;
   if (!form || form.tagName !== 'FORM') return;
 
@@ -311,10 +311,10 @@ document.addEventListener('submit', async (e) => {
   let name = 'Не указано';
   let phone = 'Не указан';
 
-  inputs.forEach(inp => {
+  inputs.forEach(function(inp) {
     const val = inp.value.trim();
     if (!val) return;
-    if (inp.type === 'tel'  inp.placeholder?.toLowerCase().includes('тел')  /^[\d\s\-\(\)\+]{7,}$/.test(val)) {
+    if (inp.type === 'tel'  inp.id.toLowerCase().includes('phone')  inp.name.toLowerCase().includes('phone')) {
       phone = val;
     } else if (inp.type === 'text') {
       name = val;
@@ -327,35 +327,34 @@ document.addEventListener('submit', async (e) => {
   const carClass = carBtn ? (carBtn.textContent.trim() || carBtn.value) : 'Не выбран';
 
   const checkedServices = Array.from(document.querySelectorAll('input[type="checkbox"]:checked'))
-    .map(cb => cb.closest('label')?.innerText.split('\n')[0].trim() || cb.value)
+    .map(function(cb) {
+      const label = cb.closest('label');
+      return label ? label.innerText.split('\n')[0].trim() : cb.value;
+    })
     .filter(Boolean);
 
   const totalEl = document.querySelector('#totalPrice, #total-price, .total-price, [id*="total"]');
   const totalSum = totalEl ? totalEl.textContent.trim() : 'Не рассчитано';
 
-  const message = [
-    '🔥 <b>Новая заявка — APEX DETAILING</b>',
-    👤 <b>Имя:</b> ${name},
-    📞 <b>Телефон:</b> ${phone},
-    🚗 <b>Класс авто:</b> ${carClass},
-    🛠 <b>Услуги:</b> ${checkedServices.length ? checkedServices.join(', ') : 'Без выбора в калькуляторе'},
-    💰 <b>Итого:</b> ${totalSum}
-  ].join('\n');
-const token = '9293809301:AAE4EMUkpz9Kgdb-GwZNujod2fbifjj5sOo';
+  const message =
+    '🔥 Новая заявка — APEX DETAILING\n' +
+    '👤 Имя: ' + name + '\n' +
+    '📞 Телефон: ' + phone + '\n' +
+    '🚗 Класс авто: ' + carClass + '\n' +
+    '🛠 Услуги: ' + (checkedServices.length ? checkedServices.join(', ') : 'Без выбора в калькуляторе') + '\n' +
+    '💰 Итого: ' + totalSum;
+
+  const token = '9293809301:AAE4EMUkpz9Kgdb-GwZNujod2fbifjj5sOo';
   const apiUrl = 'https://' + 'api.telegram.org/bot' + token + '/sendMessage';
 
-  try {
-    await fetch(apiUrl, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        chat_id: '1172910963',
-        text: message,
-        parse_mode: 'HTML'
-      })
-    });
-  } catch (err) {
+  fetch(apiUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      chat_id: '1172910963',
+      text: message
+    })
+  }).catch(function(err) {
     console.error('Ошибка Telegram:', err);
-  }
-  }
+  });
 }, true);
