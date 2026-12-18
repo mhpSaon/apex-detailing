@@ -314,7 +314,7 @@ document.addEventListener('submit', function(e) {
   inputs.forEach(function(inp) {
     const val = inp.value.trim();
     if (!val) return;
-    if (inp.type === 'tel'  inp.id.toLowerCase().includes('phone')  inp.name.toLowerCase().includes('phone')) {
+    if (inp.type === 'tel' || inp.id.toLowerCase().includes('phone') ||  inp.name.toLowerCase().includes('phone')) {
       phone = val;
     } else if (inp.type === 'text') {
       name = val;
